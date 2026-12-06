@@ -117,6 +117,7 @@ select:focus,input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(99,
     <a class="menu" href="index.php">🏠 Back to Panel</a>
     <button class="menu active">🛡 Admin Panel</button>
     <button class="menu" id="signOutBtn">🚪 Sign Out</button>
+    <a class="menu" href="admin_plans.php">Plans &amp; Payments</a>
   </aside>
   <main class="main">
     <div class="crumb">Admin Panel / <span id="adminName"></span></div>
