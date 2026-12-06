@@ -1,0 +1,8 @@
+/vendor/
+/data/*
+!/data/.htaccess
+/config/telegram.php
+*.log
+.DS_Store
+Thumbs.db
+__tmp_probe.php
